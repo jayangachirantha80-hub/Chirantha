@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open University Sri Lanka | Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            glow: '0 0 0 1px rgba(255,255,255,.08), 0 20px 50px rgba(2,6,23,.45)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at top left, rgba(56,189,248,.18), transparent 28%),
+        radial-gradient(circle at top right, rgba(168,85,247,.14), transparent 25%),
+        linear-gradient(180deg, #020617 0%, #0f172a 55%, #020617 100%);
+    }
+  </style>
+</head>
+<body class="font-sans text-slate-100 antialiased">
+  <div class="pointer-events-none fixed inset-0 overflow-hidden">
+    <div class="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-cyan-500/20 blur-3xl"></div>
+    <div class="absolute top-48 -right-24 h-80 w-80 rounded-full bg-violet-500/20 blur-3xl"></div>
+    <div class="absolute bottom-0 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-sky-500/10 blur-3xl"></div>
+  </div>
+
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/75 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <a href="#" class="group flex items-center gap-3">
+        <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-400 to-violet-500 shadow-glow">
+          <span class="text-lg font-bold text-slate-950">O</span>
+        </div>
+        <div>
+          <p class="text-sm font-semibold tracking-wide text-white">Open University Sri Lanka</p>
+          <p class="text-xs text-slate-400">Open & Distance Learning</p>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-8 text-sm text-slate-300 md:flex">
+        <a href="#about" class="hover:text-white">About</a>
+        <a href="#faculties" class="hover:text-white">Faculties</a>
+        <a href="#notes" class="hover:text-white">Papers & Notes</a>
+        <a href="#news" class="hover:text-white">News</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </nav>
+
+      <a href="#contact" class="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-white transition hover:bg-white/10">
+        Apply / Contact
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative">
+      <div class="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-24">
+        <div class="relative z-10">
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-cyan-400/20 bg-cyan-400/10 px-4 py-2 text-sm text-cyan-200">
+            <span class="h-2 w-2 rounded-full bg-cyan-300"></span>
+            Learn anywhere. Grow anytime.
+          </div>
+
+          <h1 class="max-w-2xl text-4xl font-black leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+            A modern university home for
+            <span class="bg-gradient-to-r from-cyan-300 via-sky-300 to-violet-300 bg-clip-text text-transparent">students, papers, notes</span>
+            and academic progress.
+          </h1>
+
+          <p class="mt-6 max-w-xl text-lg leading-8 text-slate-300">
+            Built for the Open University Sri Lanka with a clean, modern feel, easy navigation, and dedicated spaces for course materials, papers, notes, programmes, and student support.
+          </p>
+
+          <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+            <a href="#programmes" class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-slate-950 transition hover:scale-[1.02] hover:bg-slate-100">
+              Explore Programmes
+            </a>
+            <a href="#notes" class="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/10">
+              View Papers & Notes
+            </a>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-5 shadow-glow">
+              <p class="text-3xl font-bold text-white">09</p>
+              <p class="mt-1 text-sm text-slate-300">Regional Centers</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-5 shadow-glow">
+              <p class="text-3xl font-bold text-white">18</p>
+              <p class="mt-1 text-sm text-slate-300">Study Centers</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-5 shadow-glow">
+              <p class="text-3xl font-bold text-white">06</p>
+              <p class="mt-1 text-sm text-slate-300">Faculties</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-cyan-400/10 via-violet-400/10 to-fuchsia-400/10 blur-2xl"></div>
+          <div class="relative overflow-hidden rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 shadow-glow backdrop-blur">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm uppercase tracking-[0.25em] text-cyan-300">Student Dashboard</p>
+                <h2 class="mt-2 text-2xl font-bold text-white">Your university hub</h2>
+              </div>
+              <div class="rounded-2xl border border-cyan-400/20 bg-cyan-400/10 px-3 py-2 text-xs font-medium text-cyan-200">
+                Live-ready layout
+              </div>
+            </div>
+
+            <div class="mt-6 grid gap-4 sm:grid-cols-2">
+              <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+                <p class="text-sm text-slate-400">Contact</p>
+                <p class="mt-2 text-xl font-semibold text-white">0762640602</p>
+                <p class="mt-1 text-sm text-slate-300">jayanga@Gmail.com</p>
+              </div>
+              <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+                <p class="text-sm text-slate-400">Quick Access</p>
+                <p class="mt-2 text-xl font-semibold text-white">Papers</p>
+                <p class="mt-1 text-sm text-slate-300">Notes · PDFs · Resources</p>
+              </div>
+            </div>
+
+            <div class="mt-4 rounded-3xl border border-white/10 bg-gradient-to-br from-slate-950 to-slate-900 p-5">
+              <div class="flex items-center justify-between gap-3">
+                <div>
+                  <p class="text-sm text-slate-400">Today’s highlight</p>
+                  <p class="mt-1 text-lg font-semibold text-white">Study anytime, from anywhere</p>
+                </div>
+                <div class="h-12 w-12 rounded-2xl bg-gradient-to-br from-cyan-400 to-violet-500"></div>
+              </div>
+
+              <div class="mt-5 grid gap-3 sm:grid-cols-3">
+                <div class="rounded-2xl bg-white/5 p-4">
+                  <p class="text-xs text-slate-400">Resources</p>
+                  <p class="mt-1 font-semibold text-white">Download PDFs</p>
+                </div>
+                <div class="rounded-2xl bg-white/5 p-4">
+                  <p class="text-xs text-slate-400">Learning</p>
+                  <p class="mt-1 font-semibold text-white">Lecture Notes</p>
+                </div>
+                <div class="rounded-2xl bg-white/5 p-4">
+                  <p class="text-xs text-slate-400">Support</p>
+                  <p class="mt-1 font-semibold text-white">Contact Help</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <div class="rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-glow backdrop-blur">
+        <div class="grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">About OUSL</p>
+            <h2 class="mt-3 text-3xl font-bold text-white sm:text-4xl">Education designed for real life.</h2>
+            <p class="mt-4 max-w-3xl text-slate-300 leading-8">
+              This homepage is built around flexibility, accessibility, and academic growth. It gives students clear paths to programmes, papers, notes, and support—without clutter or visual noise.
+            </p>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+            <div class="rounded-3xl border border-white/10 bg-slate-950/60 p-5">
+              <p class="text-sm text-slate-400">Study model</p>
+              <p class="mt-2 text-lg font-semibold text-white">Open & Distance Learning</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-slate-950/60 p-5">
+              <p class="text-sm text-slate-400">Student access</p>
+              <p class="mt-2 text-lg font-semibold text-white">Island-wide learning reach</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programmes" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">Programmes</p>
+          <h2 class="mt-2 text-3xl font-bold text-white sm:text-4xl">Featured study paths</h2>
+        </div>
+        <p class="max-w-2xl text-slate-400">
+          Use this area to highlight popular degree programmes, short courses, and new intake information.
+        </p>
+      </div>
+
+      <div class="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <article class="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 shadow-glow">
+          <div class="flex items-center justify-between">
+            <span class="rounded-full bg-cyan-400/15 px-3 py-1 text-xs font-semibold text-cyan-200">Popular</span>
+            <span class="text-xs text-slate-400">Management</span>
+          </div>
+          <h3 class="mt-5 text-2xl font-bold text-white">Bachelor of Management Studies (Honours)</h3>
+          <p class="mt-3 leading-7 text-slate-300">A strong choice for learners building careers in leadership, administration, and business decision-making.</p>
+          <a href="#contact" class="mt-5 inline-flex text-sm font-semibold text-cyan-300 hover:text-cyan-200">Ask about intake →</a>
+        </article>
+
+        <article class="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 shadow-glow">
+          <div class="flex items-center justify-between">
+            <span class="rounded-full bg-violet-400/15 px-3 py-1 text-xs font-semibold text-violet-200">Digital</span>
+            <span class="text-xs text-slate-400">IT</span>
+          </div>
+          <h3 class="mt-5 text-2xl font-bold text-white">Bachelor of Science in Information Technology</h3>
+          <p class="mt-3 leading-7 text-slate-300">Designed for students aiming to grow in software, systems, networking, and modern digital careers.</p>
+          <a href="#notes" class="mt-5 inline-flex text-sm font-semibold text-violet-300 hover:text-violet-200">View notes hub →</a>
+        </article>
+
+        <article class="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 shadow-glow">
+          <div class="flex items-center justify-between">
+            <span class="rounded-full bg-emerald-400/15 px-3 py-1 text-xs font-semibold text-emerald-200">Fast track</span>
+            <span class="text-xs text-slate-400">Short Course</span>
+          </div>
+          <h3 class="mt-5 text-2xl font-bold text-white">Web Development using PHP and MySQL</h3>
+          <p class="mt-3 leading-7 text-slate-300">A practical option for learners who want hands-on skills in web design, databases, and dynamic websites.</p>
+          <a href="#contact" class="mt-5 inline-flex text-sm font-semibold text-emerald-300 hover:text-emerald-200">Get details →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="faculties" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="rounded-[2rem] border border-white/10 bg-slate-900/60 p-8 shadow-glow backdrop-blur">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">Faculties</p>
+            <h2 class="mt-2 text-3xl font-bold text-white sm:text-4xl">Academic areas students can explore</h2>
+          </div>
+          <p class="max-w-2xl text-slate-400">A clean faculty grid helps students find their path quickly.</p>
+        </div>
+
+        <div class="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+            <p class="text-sm text-slate-400">Faculty</p>
+            <h3 class="mt-2 text-xl font-semibold text-white">Education</h3>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+            <p class="text-sm text-slate-400">Faculty</p>
+            <h3 class="mt-2 text-xl font-semibold text-white">Engineering Technology</h3>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+            <p class="text-sm text-slate-400">Faculty</p>
+            <h3 class="mt-2 text-xl font-semibold text-white">Health Sciences</h3>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+            <p class="text-sm text-slate-400">Faculty</p>
+            <h3 class="mt-2 text-xl font-semibold text-white">Humanities & Social Sciences</h3>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+            <p class="text-sm text-slate-400">Faculty</p>
+            <h3 class="mt-2 text-xl font-semibold text-white">Natural Sciences</h3>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+            <p class="text-sm text-slate-400">Faculty</p>
+            <h3 class="mt-2 text-xl font-semibold text-white">Management Studies</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="notes" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+        <div class="rounded-[2rem] border border-white/10 bg-gradient-to-br from-cyan-400/10 to-violet-500/10 p-8 shadow-glow">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">Papers & Notes</p>
+          <h2 class="mt-3 text-3xl font-bold text-white sm:text-4xl">Dedicated space for study materials</h2>
+          <p class="mt-4 leading-8 text-slate-300">
+            This section is intentionally built with room for PDF links, lecture notes, past papers, model answers, and revision packs.
+          </p>
+          <div class="mt-6 grid gap-3">
+            <div class="rounded-2xl border border-white/10 bg-slate-950/60 p-4">
+              <p class="text-sm text-slate-400">01</p>
+              <p class="mt-1 font-semibold text-white">Past Papers</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-slate-950/60 p-4">
+              <p class="text-sm text-slate-400">02</p>
+              <p class="mt-1 font-semibold text-white">Lecture Notes</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-slate-950/60 p-4">
+              <p class="text-sm text-slate-400">03</p>
+              <p class="mt-1 font-semibold text-white">Answer Guides</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div class="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 shadow-glow">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-cyan-400/15 text-cyan-200">PDF</div>
+            <h3 class="mt-4 text-xl font-semibold text-white">Question Papers</h3>
+            <p class="mt-2 text-sm leading-7 text-slate-300">Organize downloads by subject, semester, and year.</p>
+          </div>
+          <div class="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 shadow-glow">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-violet-400/15 text-violet-200">N</div>
+            <h3 class="mt-4 text-xl font-semibold text-white">Lecture Notes</h3>
+            <p class="mt-2 text-sm leading-7 text-slate-300">Add quick revision notes for each module.</p>
+          </div>
+          <div class="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 shadow-glow">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-400/15 text-emerald-200">A</div>
+            <h3 class="mt-4 text-xl font-semibold text-white">Answer Sheets</h3>
+            <p class="mt-2 text-sm leading-7 text-slate-300">Offer model answers and solved examples.</p>
+          </div>
+          <div class="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 shadow-glow">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-400/15 text-amber-200">+</div>
+            <h3 class="mt-4 text-xl font-semibold text-white">Extra Resources</h3>
+            <p class="mt-2 text-sm leading-7 text-slate-300">Add links to LMS, WhatsApp groups, or Google Drive.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">Latest</p>
+          <h2 class="mt-2 text-3xl font-bold text-white sm:text-4xl">News & announcements</h2>
+        </div>
+        <p class="max-w-2xl text-slate-400">Use this block for admissions, convocation, workshops, and student activities.</p>
+      </div>
+
+      <div class="mt-8 grid gap-6 lg:grid-cols-3">
+        <article class="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 shadow-glow">
+          <p class="text-sm text-cyan-300">Announcement</p>
+          <h3 class="mt-2 text-2xl font-bold text-white">Admissions and intake updates</h3>
+          <p class="mt-3 leading-7 text-slate-300">Highlight new programme intake dates, deadlines, and application guidance here.</p>
+        </article>
+        <article class="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 shadow-glow">
+          <p class="text-sm text-violet-300">Research</p>
+          <h3 class="mt-2 text-2xl font-bold text-white">Seminars, conferences, and journals</h3>
+          <p class="mt-3 leading-7 text-slate-300">Showcase faculty research activity and published work in a neat card layout.</p>
+        </article>
+        <article class="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 shadow-glow">
+          <p class="text-sm text-emerald-300">Student Life</p>
+          <h3 class="mt-2 text-2xl font-bold text-white">Clubs, support, and services</h3>
+          <p class="mt-3 leading-7 text-slate-300">Add student services, welfare details, workshops, and support contacts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+      <div class="rounded-[2rem] border border-white/10 bg-slate-900/70 p-8 shadow-glow backdrop-blur">
+        <div class="grid gap-8 lg:grid-cols-[1fr_0.9fr]">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">Contact</p>
+            <h2 class="mt-3 text-3xl font-bold text-white sm:text-4xl">Get in touch</h2>
+            <p class="mt-4 max-w-2xl leading-8 text-slate-300">
+              Add enquiries, admissions support, or paper-upload instructions here so students can contact the university quickly.
+            </p>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+              <a href="tel:+94762640602" class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-slate-950 transition hover:bg-slate-100">
+                Call: 0762640602
+              </a>
+              <a href="mailto:jayanga@Gmail.com" class="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/10">
+                Email: jayanga@Gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+              <p class="text-sm text-slate-400">Admissions</p>
+              <p class="mt-2 text-lg font-semibold text-white">Apply / Inquire</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+              <p class="text-sm text-slate-400">Resources</p>
+              <p class="mt-2 text-lg font-semibold text-white">Papers / Notes</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+              <p class="text-sm text-slate-400">Support</p>
+              <p class="mt-2 text-lg font-semibold text-white">Student Help</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-5">
+              <p class="text-sm text-slate-400">Design</p>
+              <p class="mt-2 text-lg font-semibold text-white">Modern Tailwind UI</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-slate-950/80">
+    <div class="mx-auto max-w-7xl px-4 py-8 text-sm text-slate-400 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <p>© 2026 Open University Sri Lanka. Built with Tailwind CSS.</p>
+        <p>Image-free modern homepage layout.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
